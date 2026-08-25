@@ -42,5 +42,16 @@
         "branch-alias": {
             "dev-master": "3.1-dev"
         }
+    },
+    "require-dev": {
+        "hyperf/codec": "~3.1.0",
+        "hyperf/coroutine": "~3.1.0",
+        "hyperf/di": "~3.1.0",
+        "hyperf/support": "~3.1.0",
+        "hyperf/tappable": "~3.1.0",
+        "mockery/mockery": "^1.6",
+        "monolog/monolog": "^3.1",
+        "nesbot/carbon": "^3.0",
+        "phpunit/phpunit": "^10.5"
     }
 }
